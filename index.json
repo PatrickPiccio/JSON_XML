@@ -1,0 +1,99 @@
+{
+  "emergencyIncidentReports": [
+    {
+      "incidentId": "EIR-001",
+      "incidentType": "Fire",
+      "location": {
+        "street": "Rizal Street",
+        "barangay": "San Isidro",
+        "city": "Quezon City"
+      },
+      "reportedBy": {
+        "name": "Jose Ramirez",
+        "contactNumber": "09171234567"
+      },
+      "incidentTime": "2025-01-05T21:45:00",
+      "response": {
+        "unitAssigned": "Fire Station 3",
+        "arrivalTime": "2025-01-05T21:58:00"
+      },
+      "status": "Resolved"
+    },
+    {
+      "incidentId": "EIR-002",
+      "incidentType": "Road Accident",
+      "location": {
+        "street": "Commonwealth Avenue",
+        "barangay": "Batasan Hills",
+        "city": "Quezon City"
+      },
+      "reportedBy": {
+        "name": "Angela Cruz",
+        "contactNumber": "09201234567"
+      },
+      "incidentTime": "2025-01-06T07:30:00",
+      "response": {
+        "unitAssigned": "Traffic Response Unit",
+        "arrivalTime": "2025-01-06T07:42:00"
+      },
+      "status": "Ongoing"
+    },
+    {
+      "incidentId": "EIR-003",
+      "incidentType": "Medical Emergency",
+      "location": {
+        "street": "Del Pilar Street",
+        "barangay": "Santa Lucia",
+        "city": "Manila"
+      },
+      "reportedBy": {
+        "name": "Mark Villanueva",
+        "contactNumber": "09351234567"
+      },
+      "incidentTime": "2025-01-06T14:10:00",
+      "response": {
+        "unitAssigned": "Ambulance Unit 5",
+        "arrivalTime": "2025-01-06T14:18:00"
+      },
+      "status": "Resolved"
+    },
+    {
+      "incidentId": "EIR-004",
+      "incidentType": "Flood",
+      "location": {
+        "street": "Maharlika Highway",
+        "barangay": "San Roque",
+        "city": "Marikina"
+      },
+      "reportedBy": {
+        "name": "Linda Morales",
+        "contactNumber": "09461234567"
+      },
+      "incidentTime": "2025-01-07T03:20:00",
+      "response": {
+        "unitAssigned": "Disaster Response Team A",
+        "arrivalTime": "2025-01-07T03:45:00"
+      },
+      "status": "Ongoing"
+    },
+    {
+      "incidentId": "EIR-005",
+      "incidentType": "Power Outage",
+      "location": {
+        "street": "Bonifacio Avenue",
+        "barangay": "Bagong Silangan",
+        "city": "Caloocan"
+      },
+      "reportedBy": {
+        "name": "Eric Mendoza",
+        "contactNumber": "09511234567"
+      },
+      "incidentTime": "2025-01-07T18:55:00",
+      "response": {
+        "unitAssigned": "Electric Maintenance Unit",
+        "arrivalTime": "2025-01-07T19:20:00"
+      },
+      "status": "Resolved"
+    }
+  ]
+} 

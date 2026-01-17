@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<emergencyIncidentReports>
+    <incident>
+        <incidentId>EIR-001</incidentId>
+        <incidentType>Fire</incidentType>
+        <location>
+            <street>Rizal Street</street>
+            <barangay>San Isidro</barangay>
+            <city>Quezon City</city>
+        </location>
+        <reportedBy>
+            <name>Jose Ramirez</name>
+            <contactNumber>09171234567</contactNumber>
+        </reportedBy>
+        <incidentTime>2025-01-05T21:45:00</incidentTime>
+        <response>
+            <unitAssigned>Fire Station 3</unitAssigned>
+            <arrivalTime>2025-01-05T21:58:00</arrivalTime>
+        </response>
+        <status>Resolved</status>
+    </incident>
+
+    <incident>
+        <incidentId>EIR-002</incidentId>
+        <incidentType>Road Accident</incidentType>
+        <location>
+            <street>Commonwealth Avenue</street>
+            <barangay>Batasan Hills</barangay>
+            <city>Quezon City</city>
+        </location>
+        <reportedBy>
+            <name>Angela Cruz</name>
+            <contactNumber>09201234567</contactNumber>
+        </reportedBy>
+        <incidentTime>2025-01-06T07:30:00</incidentTime>
+        <response>
+            <unitAssigned>Traffic Response Unit</unitAssigned>
+            <arrivalTime>2025-01-06T07:42:00</arrivalTime>
+        </response>
+        <status>Ongoing</status>
+    </incident>
+
+    <incident>
+        <incidentId>EIR-003</incidentId>
+        <incidentType>Medical Emergency</incidentType>
+        <location>
+            <street>Del Pilar Street</street>
+            <barangay>Santa Lucia</barangay>
+            <city>Manila</city>
+        </location>
+        <reportedBy>
+            <name>Mark Villanueva</name>
+            <contactNumber>09351234567</contactNumber>
+        </reportedBy>
+        <incidentTime>2025-01-06T14:10:00</incidentTime>
+        <response>
+            <unitAssigned>Ambulance Unit 5</unitAssigned>
+            <arrivalTime>2025-01-06T14:18:00</arrivalTime>
+        </response>
+        <status>Resolved</status>
+    </incident>
+
+    <incident>
+        <incidentId>EIR-004</incidentId>
+        <incidentType>Flood</incidentType>
+        <location>
+            <street>Maharlika Highway</street>
+            <barangay>San Roque</barangay>
+            <city>Marikina</city>
+        </location>
+        <reportedBy>
+            <name>Linda Morales</name>
+            <contactNumber>09461234567</contactNumber>
+        </reportedBy>
+        <incidentTime>2025-01-07T03:20:00</incidentTime>
+        <response>
+            <unitAssigned>Disaster Response Team A</unitAssigned>
+            <arrivalTime>2025-01-07T03:45:00</arrivalTime>
+        </response>
+        <status>Ongoing</status>
+    </incident>
+
+    <incident>
+        <incidentId>EIR-005</incidentId>
+        <incidentType>Power Outage</incidentType>
+        <location>
+            <street>Bonifacio Avenue</street>
+            <barangay>Bagong Silangan</barangay>
+            <city>Caloocan</city>
+        </location>
+        <reportedBy>
+            <name>Eric Mendoza</name>
+            <contactNumber>09511234567</contactNumber>
+        </reportedBy>
+        <incidentTime>2025-01-07T18:55:00</incidentTime>
+        <response>
+            <unitAssigned>Electric Maintenance Unit</unitAssigned>
+            <arrivalTime>2025-01-07T19:20:00</arrivalTime>
+        </response>
+        <status>Resolved</status>
+    </incident>
+</emergencyIncidentReports>
